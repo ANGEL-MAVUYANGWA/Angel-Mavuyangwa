@@ -1,155 +1,296 @@
-# ✨ Hi, I'm Angel Mavuyangwa ✨
+# 👋 Hi, I'm Angel Mavuyangwa  
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=28&pause=1000&color=00F0FF&center=true&vCenter=true&width=1000&lines=Junior+Data+Analyst+%7C+Python+%7C+SQL+%7C+Power+BI;Turning+Data+into+Decisions+%7C+Insights+%7C+Impact;From+Raw+Numbers+→+Business+Magic;Analytics+%7C+Forecasting+%7C+Machine+Learning" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00C2FF&center=true&vCenter=true&width=900&lines=Junior+Data+Analyst+%7C+Python+%7C+SQL+%7C+Power+BI;Data+Cleaning+%7C+Visualization+%7C+Machine+Learning;Transforming+Raw+Data+Into+Business+Insights;Analytics+%7C+Forecasting+%7C+Data-Driven+Decision+Making" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/github/followers/ANGEL-MAVUYANGWA?label=🌟%20Followers&logo=github&style=for-the-badge&color=0A66C2&labelColor=0D1117"/>
-  <img src="https://komarev.com/ghpvc/?username=ANGEL-MAVUYANGWA&color=blueviolet&style=for-the-badge&label=👁️%20VIEWS"/>
-  <a href="mailto:angel@datadrive.com">
-    <img src="https://img.shields.io/badge/📧%20Email-Angel-red?style=for-the-badge&logo=gmail&labelColor=0D1117"/>
+  <a href="https://github.com/ANGEL-MAVUYANGWA">
+    <img src="https://img.shields.io/github/followers/ANGEL-MAVUYANGWA?label=Followers&logo=github&style=for-the-badge&color=00C2FF&labelColor=000000"/>
   </a>
-  <a href="https://www.linkedin.com/in/angel-mavuyangwa">
-    <img src="https://img.shields.io/badge/🔗%20LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&labelColor=0D1117"/>
+  <a href="https://komarev.com/ghpvc/?username=ANGEL-MAVUYANGWA">
+    <img src="https://komarev.com/ghpvc/?username=ANGEL-MAVUYANGWA&color=blueviolet&style=for-the-badge&label=PROFILE+VIEWS"/>
+  </a>
+  <a href="mailto:your-email@example.com">
+    <img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail"/>
+  </a>
+  <a href="https://www.linkedin.com/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin"/>
   </a>
 </p>
 
 ---
 
-## 🧙‍♂️ The Analyst Behind the Curtain
+# 🚀 About Me  
 
-> *"I don't just see data—I see stories waiting to be told, problems waiting to be solved, and decisions waiting to be empowered."*
+I am a passionate **Junior Data Analyst** focused on transforming raw data into actionable insights that drive smarter business decisions.  
 
-Hey there! I'm **Angel**, a data detective, insight architect, and junior analyst on a mission to prove that **small data can spark big change**. I thrive in the messy middle between raw spreadsheets and "aha!" moments—cleaning, exploring, visualizing, and predicting my way to business impact.
+I specialize in:
 
-📍 **Based in South Africa**  
-🎯 **Current quest:** Master ML workflows + build my first production dashboard  
-🧠 **Always learning:** Cloud analytics (AWS/Azure) & advanced forecasting  
-⚡ **Fun fact:** I once found a $50K revenue leak just by cleaning a messy column of dates.
+- 📊 Data Cleaning & Data Preparation  
+- 📈 Exploratory Data Analysis (EDA)  
+- 🧠 Machine Learning & Predictive Analytics  
+- 🗃️ SQL Database Querying & Optimization  
+- 📉 Dashboard Creation & Data Visualization  
+- 🐍 Python Automation & Data Processing  
+- 📊 Business Intelligence & Reporting  
 
----
-
-## 🔮 My Analytics Arsenal
-
-### 🧰 Core Superpowers
-
-| Category | Tools & Tech |
-|----------|---------------|
-| **Languages** | ![Python](https://img.shields.io/badge/Python-3670A0?logo=python&logoColor=ffdd54) ![SQL](https://img.shields.io/badge/SQL-%2307405e.svg?logo=postgresql) ![Java](https://img.shields.io/badge/Java-%23ED8B00.svg?logo=openjdk) |
-| **Data Wrangling** | ![Pandas](https://img.shields.io/badge/Pandas-150458?logo=pandas) ![NumPy](https://img.shields.io/badge/NumPy-%23013243.svg?logo=numpy) |
-| **Visualization** | ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557c) ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?logo=powerbi) ![Excel](https://img.shields.io/badge/Excel-217346?logo=microsoft-excel) |
-| **Machine Learning** | ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?logo=scikit-learn) |
-| **Databases & Tools** | ![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql) ![Git](https://img.shields.io/badge/Git-F05032?logo=git) ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?logo=jupyter) ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?logo=visual-studio-code) |
+📍 South Africa  
+🎯 Focused on building impactful data-driven solutions using analytics and machine learning.
 
 ---
 
-## 🏆 Projects That Matter
+# 🛠️ Tech Stack  
 
-### 🛒 [E-Commerce Sales Analytics](https://github.com/ANGEL-MAVUYANGWA/E-Commerce-Sales-Analytics-)
+## 💻 Programming & Query Languages  
+
+![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+![SQL](https://img.shields.io/badge/sql-%2307405e.svg?style=for-the-badge&logo=postgresql&logoColor=white)
+![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
+
+---
+
+## 📊 Data Analytics & Visualization  
+
+![Pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/matplotlib-11557c?style=for-the-badge)
+![Power BI](https://img.shields.io/badge/powerbi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Excel](https://img.shields.io/badge/excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
+
+---
+
+## 🤖 Machine Learning & AI  
+
+![Scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
+![Machine Learning](https://img.shields.io/badge/Machine-Learning-blueviolet?style=for-the-badge)
+![AI](https://img.shields.io/badge/AI-Analytics-8A2BE2?style=for-the-badge)
+
+---
+
+## 🗄️ Databases & Tools  
+
+![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
+![Git](https://img.shields.io/badge/git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Jupyter](https://img.shields.io/badge/jupyter-F37626.svg?style=for-the-badge&logo=jupyter&logoColor=white)
+![VS Code](https://img.shields.io/badge/vscode-007ACC.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white)
+
+---
+
+# 📌 Featured Projects  
+
+## 🛒 E-Commerce Sales Analytics  
+
+🔗 **Repository:**  
+[E-Commerce-Sales-Analytics-](https://github.com/ANGEL-MAVUYANGWA/E-Commerce-Sales-Analytics-)
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/ANGEL-MAVUYANGWA/E-Commerce-Sales-Analytics-/main/reports/images/dashboard.png" width="800" alt="dashboard preview"/>
+  <img src="https://raw.githubusercontent.com/ANGEL-MAVUYANGWA/E-Commerce-Sales-Analytics-/main/reports/images/dashboard.png" width="850"/>
 </p>
 
-**What & Why:** An end-to-end dive into online retail—cleaning thousands of rows, uncovering customer segments, and visualizing what actually drives revenue.  
-**Impact:** Delivered 3 actionable recommendations that would boost retention by ~12%.  
-**Stack:** Python, Pandas, Matplotlib, SQL, Jupyter
+### 📖 Overview  
+
+An end-to-end data analytics project focused on analyzing e-commerce sales performance, customer behavior, and revenue trends.
+
+### 🔍 Key Features  
+
+- Cleaned and transformed raw sales datasets  
+- Performed exploratory data analysis (EDA)  
+- Created business insights dashboards  
+- Visualized sales trends and customer patterns  
+- Generated actionable business recommendations  
+
+### 🛠️ Tech Used  
+
+`Python` • `Pandas` • `Matplotlib` • `SQL` • `Jupyter Notebook`
 
 ---
 
-### 📈 [Forecasting Stock Price Trends](https://github.com/ANGEL-MAVUYANGWA/Forecasting-Stock-Price-Trends)
+## 📈 Forecasting Stock Price Trends  
+
+🔗 **Repository:**  
+[Forecasting-Stock-Price-Trends](https://github.com/ANGEL-MAVUYANGWA/Forecasting-Stock-Price-Trends)
 
 <p align="center">
-  <img src="https://images.unsplash.com/photo-1642543492481-44e81e3914a7?q=80&w=1200&auto=format&fit=crop" width="800"/>
+  <img src="https://images.unsplash.com/photo-1642543492481-44e81e3914a7?q=80&w=1200&auto=format&fit=crop" width="850"/>
 </p>
 
-**What & Why:** Built a time-series model to predict short-term stock movements—because the past holds clues to the future.  
-**Learned:** Feature engineering for financial data + avoiding overfitting in volatile markets.  
-**Stack:** Python, Scikit-learn, Pandas, NumPy, Matplotlib
+### 📖 Overview  
+
+A machine learning project focused on predicting future stock price trends using historical financial data.
+
+### 🔍 Key Features  
+
+- Historical stock market analysis  
+- Time-series forecasting  
+- Predictive machine learning models  
+- Data visualization of market trends  
+- Performance evaluation metrics  
+
+### 🛠️ Tech Used  
+
+`Python` • `Scikit-learn` • `Pandas` • `NumPy` • `Matplotlib`
 
 ---
 
-### 👁️ [Face Recognition Application](https://github.com/ANGEL-MAVUYANGWA/face-recognition-application)
+## 👁️ Face Recognition Application  
+
+🔗 **Repository:**  
+[face-recognition-application](https://github.com/ANGEL-MAVUYANGWA/face-recognition-application)
 
 <p align="center">
-  <img src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?q=80&w=1200&auto=format&fit=crop" width="800"/>
+  <img src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?q=80&w=1200&auto=format&fit=crop" width="850"/>
 </p>
 
-**What & Why:** A real-time computer vision system that detects and recognizes faces—my first step into AI deployment.  
-**Cool part:** Works at 25+ FPS on a standard laptop.  
-**Stack:** Python, OpenCV, Machine Learning
+### 📖 Overview  
+
+An AI-powered computer vision application that detects and recognizes faces in real time.
+
+### 🔍 Key Features  
+
+- Real-time face detection  
+- Face recognition processing  
+- Computer vision integration  
+- Image preprocessing techniques  
+- AI-powered identification system  
+
+### 🛠️ Tech Used  
+
+`Python` • `OpenCV` • `Machine Learning` • `Computer Vision`
 
 ---
 
-### 🏦 [Banking System](https://github.com/ANGEL-MAVUYANGWA/Banking-System)
+## 🏦 Banking System  
+
+🔗 **Repository:**  
+[Banking-System](https://github.com/ANGEL-MAVUYANGWA/Banking-System)
 
 <p align="center">
-  <img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?q=80&w=1200&auto=format&fit=crop" width="800"/>
+  <img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?q=80&w=1200&auto=format&fit=crop" width="850"/>
 </p>
 
-**What & Why:** A secure Java-based banking CLI with accounts, transactions, and persistence—OOP principles in action.  
-**Stack:** Java, OOP, MySQL
+### 📖 Overview  
+
+A Java-based banking application demonstrating object-oriented programming principles and secure transaction handling.
+
+### 🔍 Key Features  
+
+- Account management system  
+- Deposit & withdrawal functionality  
+- Secure transaction handling  
+- Object-oriented architecture  
+- User-friendly console interface  
+
+### 🛠️ Tech Used  
+
+`Java` • `OOP` • `MySQL`
 
 ---
 
-### ⛓️ [JavaChain — Enterprise Blockchain Platform](https://github.com/ANGEL-MAVUYANGWA/JavaChain---Enterprise-Blockchain-Platform)
+## ⛓️ JavaChain — Enterprise Blockchain Platform  
+
+🔗 **Repository:**  
+[JavaChain---Enterprise-Blockchain-Platform](https://github.com/ANGEL-MAVUYANGWA/JavaChain---Enterprise-Blockchain-Platform)
 
 <p align="center">
-  <img src="https://images.unsplash.com/photo-1639322537228-f710d846310a?q=80&w=1200&auto=format&fit=crop" width="800"/>
+  <img src="https://images.unsplash.com/photo-1639322537228-f710d846310a?q=80&w=1200&auto=format&fit=crop" width="850"/>
 </p>
 
-**What & Why:** A proof-of-concept blockchain in pure Java—hashing, validation, and immutable ledgers.  
-**Why build it?** To truly understand decentralization, not just talk about it.  
-**Stack:** Java, SHA-256, Custom data structures
+### 📖 Overview  
+
+A blockchain-inspired enterprise platform built using Java to demonstrate decentralized transaction concepts and secure architecture.
+
+### 🔍 Key Features  
+
+- Blockchain structure implementation  
+- Secure transaction records  
+- Distributed ledger concepts  
+- Hashing and validation mechanisms  
+- Enterprise-level architecture simulation  
+
+### 🛠️ Tech Used  
+
+`Java` • `Blockchain Concepts` • `OOP`
 
 ---
 
-### 💪 [FitMetric Application](https://github.com/ANGEL-MAVUYANGWA/fitmetric-application)
+## 💪 FitMetric Application  
+
+🔗 **Repository:**  
+[fitmetric-application](https://github.com/ANGEL-MAVUYANGWA/fitmetric-application)
 
 <p align="center">
-  <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?q=80&w=1200&auto=format&fit=crop" width="800"/>
+  <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?q=80&w=1200&auto=format&fit=crop" width="850"/>
 </p>
 
-**What & Why:** Health analytics dashboard that tracks performance trends and personal bests—because data should make you stronger.  
-**Stack:** Java, Analytics, Data Visualization
+### 📖 Overview  
+
+A health and fitness analytics application designed to track fitness performance and health metrics.
+
+### 🔍 Key Features  
+
+- Fitness data tracking  
+- Health metric analysis  
+- Performance monitoring dashboards  
+- User analytics and reporting  
+- Interactive fitness insights  
+
+### 🛠️ Tech Used  
+
+`Java` • `Analytics` • `Data Visualization`
 
 ---
 
-## 📊 My Data Story (By the Numbers)
+# 📊 GitHub Analytics  
 
 <p align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=ANGEL-MAVUYANGWA&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github&include_all_commits=true&count_private=true" />
   <img height="170" src="https://streak-stats.demolab.com?user=ANGEL-MAVUYANGWA&theme=github-dark-blue&hide_border=true" />
 </p>
 
+---
+
+# 🥧 Most Used Languages  
+
 <p align="center">
-  <img height="220" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ANGEL-MAVUYANGWA&layout=donut&theme=github_dark&hide_border=true&langs_count=6" />
+  <img height="220" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ANGEL-MAVUYANGWA&layout=donut&theme=github_dark&hide_border=true&langs_count=8" />
 </p>
 
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=ANGEL-MAVUYANGWA&theme=tokyo-night&hide_border=true)
+---
+
+# 📈 Contribution Activity  
+
+![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=ANGEL-MAVUYANGWA&theme=tokyo-night)
 
 ---
 
-## 🗺️ 2026 Roadmap
+# 🎯 2026 Goals  
 
-| Goal | Status |
-|------|--------|
-| 🧑‍💻 Become a professional Data Analyst | 🟡 In progress |
-| 🤖 Build + deploy an ML forecasting system | 🔴 Not started |
-| 📈 Master Power BI & Tableau dashboards | 🟢 Active |
-| ☁️ Earn a cloud data cert (AWS/Azure) | 🟡 Planned |
-| 🌍 Contribute to 3 open-source analytics repos | 🔴 Hunting |
-
----
-
-## 🤝 Let's Create Something Data-Driven
-
-[![GitHub](https://img.shields.io/badge/GitHub-ANGEL--MAVUYANGWA-0D1117?style=for-the-badge&logo=github)](https://github.com/ANGEL-MAVUYANGWA)
-[![Email](https://img.shields.io/badge/Email-Say%20Hi-red?style=for-the-badge&logo=gmail)](mailto:angel@datadrive.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/angel-mavuyangwa)
+- 📊 Become a professional Data Analyst  
+- 🤖 Build advanced machine learning systems  
+- 📈 Master Power BI and Tableau  
+- 🧠 Improve predictive analytics skills  
+- ☁️ Learn cloud-based data engineering  
+- 🌍 Contribute to open-source analytics projects  
 
 ---
 
-> 💡 *“Raw data is just noise. Analytics is the melody. Decisions are the music.”*  
-> — *Angel Mavuyangwa*
+# 📫 Connect With Me  
+
+[![GitHub](https://img.shields.io/badge/GitHub-ANGEL--MAVUYANGWA-black?style=for-the-badge&logo=github)](https://github.com/ANGEL-MAVUYANGWA)
+
+[![Email](https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail)](mailto:your-email@example.com)
+
+---
+
+# 🌟 Why Work With Me?  
+
+✅ Strong analytical and problem-solving skills  
+✅ Passionate about data-driven decision making  
+✅ Experience with real-world analytics projects  
+✅ Clean and well-documented code practices  
+✅ Focused on continuous learning and growth  
+
+---
+
+> 💡 *“Turning raw data into meaningful insights that drive smarter decisions.”*
