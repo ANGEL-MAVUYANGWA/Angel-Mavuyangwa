@@ -1,7 +1,7 @@
 # 👋 Hi, I'm Angel Mavuyangwa  
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00C2FF&center=true&vCenter=true&width=900&lines=Junior+Data+Analyst+%7C+Python+%7C+SQL+%7C+Power+BI;Data+Cleaning+%7C+Visualization+%7C+Machine+Learning;Transforming+Raw+Data+Into+Business+Insights;Analytics+%7C+Forecasting+%7C+Data-Driven+Decision+Making" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00C2FF&center=true&vCenter=true&width=900&lines=Aspiring+Software+Developer;Java+%7C+Spring+Boot+%7C+React;Junior+Data+Analyst+%7C+Python+%7C+SQL+%7C+Power+BI;Data+Cleaning+%7C+Visualization+%7C+Machine+Learning;Analytics+%7C+Forecasting+%7C+Data-Driven+Decision+Making" />
 </p>
 
 <p align="center">
